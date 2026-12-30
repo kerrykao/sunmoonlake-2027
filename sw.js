@@ -1,9 +1,9 @@
-const CACHE = "sml-2027-v2";
+const CACHE = "sml-2027-v3";
 const ASSETS = [
   "./",
   "./index.html",
   "./styles.css?v=1",
-  "./data.js?v=2",
+  "./data.js?v=3",
   "./app.js?v=1",
   "./manifest.webmanifest",
   "./hero.jpg",
